@@ -37,3 +37,16 @@
    Meeting concluded with the lab session at 4:30PM.
 
 ## 📑 Backlog
+
+- [Management] Creation of team board and team wiki, GitHub repo
+- [Management] Solidification of use cases and requirements
+- [Frontend] Landing Page Design
+- [Backend] Notes Listing Page
+- [Backend] Notes Upload Page
+- [Backend] Notes Editing Page
+
+## 📦 Deliverables
+
+### Project Proposal
+
+### Use Case Model
