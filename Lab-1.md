@@ -1,4 +1,9 @@
+- Formation of team
+- Creation of shared repositories and communication channels
+- Propose what to build
+
 ## ⏲️ Meeting Minutes
+
 1. **Opening**
 
    Meeting started around 3.00PM, all members were present.
