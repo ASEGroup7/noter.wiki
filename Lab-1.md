@@ -55,3 +55,4 @@
 ### Project Proposal
 
 ### Use Case Model
+![use_case](https://github.com/user-attachments/assets/f0601274-f3e6-4d01-ae25-bc7085efce55)
