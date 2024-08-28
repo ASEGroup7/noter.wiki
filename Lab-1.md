@@ -67,6 +67,4 @@
    An open source repository for student notes, where students can upload, star and fork annotated versions of uploaded notes. Notes can be in PDF or document files, or uploaded markdown. Uploaded notes will be transcribed into text, if suitable.
 
 ### Use Case Model
-![use_case](https://github.com/user-attachments/assets/207041b7-dac1-4a7f-974a-ca513e3cae65)
-
-
+![use_case](https://github.com/user-attachments/assets/04cce304-ce11-4037-b765-9c9e4e1080df)
