@@ -54,9 +54,8 @@
 - [Management] Creation of team board and team wiki, GitHub repo
 - [Management] Solidification of use cases and requirements
 - [Frontend] Landing Page Design
-- [Backend] Notes Listing Page
-- [Backend] Notes Upload Page
-- [Backend] Notes Editing Page
+- [Backend] Notes page functions (Listing, Upload, Edit)
+- [Backend] Database implementation
 
 ## 📦 Deliverables
 
