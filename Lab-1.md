@@ -51,8 +51,9 @@
 
 ## 📑 Backlog
 
-- [Management] Creation of team board and team wiki, GitHub repo
+- [Management] Creation of team wiki, GitHub repo
 - [Management] Solidification of use cases and requirements
+- [Quality] Research on front-end QA tools
 - [Frontend] Landing Page Design
 - [Backend] Notes page functions (Listing, Upload, Edit)
 - [Backend] Database implementation
