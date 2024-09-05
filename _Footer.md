@@ -1,7 +1,7 @@
-- **Project Manager:** Charles example@gmail.com
-- **Release Manager:** Sang Won example@gmail.com
+- **Project Manager:** Charles charles.chan99@gmail.com
+- **Release Manager:** Sang Won sharprang@naver.com
 - **Tech Lead:** Shun Jie shunjieyong00@gmail.com
-- **Frontend Dev:** Belvedere example@gmail.com
-- **Backend Dev:** Ling Peng example@gmail.com
-- **QA Lead:** Jesica example@gmail.com  
+- **Frontend Dev:** Belvedere bsong003@e.ntu.edu.sg
+- **Backend Dev:** Thnglingpeng0508@gmail.com
+- **QA Lead:** Jesica jtjan001@e.ntu.edu.sg 
 
