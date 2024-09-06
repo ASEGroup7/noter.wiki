@@ -51,12 +51,17 @@
 
 ## 📑 Backlog
 
-- [Management] Creation of team wiki, GitHub repo
-- [Management] Solidification of use cases and requirements
-- [Quality] Research on front-end QA tools
+![Lab1GanttChart](https://github.com/user-attachments/assets/234ad6a9-4893-4a7f-ba17-bad100a60623)
+![Screenshot 2024-09-06 131628](https://github.com/user-attachments/assets/f6c22d4e-e3c6-49c4-9727-15d834a4d3a3)
+
+- [Management] Creation of team board and team wiki, GitHub repo
+- [Management] Create use cases and requirements
 - [Frontend] Landing Page Design
-- [Backend] Notes page functions (Listing, Upload, Edit)
-- [Backend] Database implementation
+- [QA] Research frontend QA tools
+- [Backend] Notes Page Features
+- [Backend] Implement Database
+
+[TeamBacklog(Lab1).xlsx](https://github.com/user-attachments/files/16903095/TeamBacklog.Lab1.xlsx)
 
 ## 📦 Deliverables
 
@@ -66,5 +71,8 @@
 
    An open source repository for student notes, where students can upload, star and fork annotated versions of uploaded notes. Notes can be in PDF or document files, or uploaded markdown. Uploaded notes will be transcribed into text, if suitable.
 
+[Project_Proposal.docx](https://github.com/user-attachments/files/16903079/Project_Proposal.docx)
+
 ### Use Case Model
-![use_case](https://github.com/user-attachments/assets/04cce304-ce11-4037-b765-9c9e4e1080df)
+![Use_case_diagram](https://github.com/user-attachments/assets/6708c5a7-7780-4e20-8817-6ad8836b1e02)
+
